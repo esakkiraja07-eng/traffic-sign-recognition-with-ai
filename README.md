@@ -31,8 +31,8 @@ To install: copy the APK to your Android phone, open it, and allow "Install from
 
 - Python
 - OpenCV
-- [Add your AI model: TensorFlow / PyTorch / YOLO]
-- [Add your web framework: Flask / Streamlit / FastAPI]
+- [ AI model: TensorFlow / PyTorch / YOLO]
+- [ web framework: Flask / Streamlit / FastAPI]
 - Hosted on Render
 
 ## Project Files
@@ -52,10 +52,10 @@ python app.py
 
 Then open the link shown in the terminal in your browser.
 
-## Team
+## 
 
 - Esakkiraja M
-- [Add team member names]
+- 
 
 ## Future Work
 
